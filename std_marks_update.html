@@ -1,0 +1,23 @@
+<html>
+    <body>
+        <h2>
+            Call by value example in java script
+        </h2>
+        <p id="before"></p>
+        <p id="inside"></p>
+        <p id="after"></p>
+        <button onclick="updateMarks()">Update Marks</button>
+        <script>
+            function changeMarks(marks){
+                marks=95; //changing local copy
+                document.getElementById("inside").innerHTML="Marks inside function:"+marks;
+            }
+            function updateMarks(){
+                let studentMarks=80;
+                document.getElementById("before").innerHTML="Marks before function call:"+studentMarks;
+                changeMarks(studentMarks);
+                document.getElementById("after").innerHTML="Marks after function call:"+studentMarks;
+            }
+        </script>
+    </body>
+</html>

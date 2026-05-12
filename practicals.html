@@ -1,0 +1,37 @@
+<html>
+<head>
+<title>Arrow Function Example</title>
+</head>
+<body>
+
+<h2>Arrow Functions and Lexical this</h2>
+<p id="result"></p>
+
+<script>
+
+let output = "";
+
+// Arrow function example
+const add = (a, b) => a + b;
+output += "1. Arrow Function (10 + 8): " + add(10,8) + "<br>";
+
+// Object with arrow function inside setTimeout
+let person = {
+    name: "Arnab",
+    showName: function() {
+        setTimeout(() => {
+            document.getElementById("result").innerHTML += 
+            "2. Name using lexical this: " + this.name;
+        }, 1000);
+    }
+};
+
+document.getElementById("result").innerHTML = output;
+
+// call function
+person.showName();
+
+</script>
+
+</body>
+</html>

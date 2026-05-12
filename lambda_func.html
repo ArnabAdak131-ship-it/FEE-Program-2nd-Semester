@@ -1,0 +1,24 @@
+<html>
+    <body>
+        <h2>Guess the Number(1-10)</h2>
+        <input type="number" id="guess" placeholder="Enter number">
+        <button id="btn">Check</button>
+        <p id="result"></p>
+        <script>
+            //Generate random number
+            const randomNumber=Math.floor(Math.random()*10)+1;
+            //Arrow function for checking guess
+            const checkGuess = () => {
+                const userGuess = Number(document.getElementById("guess").value);
+                const result = document.getElementById("result");
+                if(userGuess=== randomNumber){
+                    result.innerHTML="👌 Correct! You won!";
+                } else {
+                    result.innerHTML="❌ Wrong! Try Again!";
+                }
+            };
+            //Event listener using arrow function
+            document.getElementById("btn").addEventListener("click",checkGuess);
+        </script>
+    </body>
+</html>

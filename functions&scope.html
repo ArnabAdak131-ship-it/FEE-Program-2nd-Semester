@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <title>JS Functions</title>
+    </head>
+    <body>
+        <h3>Open Console to see Output</h3>
+        <script>
+            let x=10; //GLobal Variable
+            //Function eclaration
+            function showA() {
+                let a=5; //Local Variable
+                console.log("Function Declaration: a=", a);
+            }
+            //2. Function Expression 
+            const showB = function(){
+                let b=15; //Function Scope
+                console.log("Function Expression:b=",b);
+            };
+            //3. Arrow Function
+            const showC = () => {
+                let c=25; //Block scope
+                console.log("Arrow Function:c=",c);
+            };
+            //Fundamental Calls
+            showA();
+            showB();
+            showC();
+        </script>
+    </body>
+</html>

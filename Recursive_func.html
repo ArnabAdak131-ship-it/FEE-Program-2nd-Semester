@@ -1,0 +1,19 @@
+<html>
+    <body>
+        <h3>Recursive Example</h3>
+        <button onclick="calculate()">Find Factorial</button>
+        <p id="result"></p>
+        <script>
+            function factorial(n){
+                if(n===1){
+                    return 1;
+                }
+                return n*factorial(n-1);
+            }
+            function calculate(){
+                let num=5;
+                document.getElementById("result").innerHTML="Factorial of" + num + "is" + factorial(num);
+            }
+        </script>
+    </body>
+</html>

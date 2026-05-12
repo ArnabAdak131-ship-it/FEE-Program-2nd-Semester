@@ -1,0 +1,16 @@
+<html>
+    <body>
+        <buttion id="btn">Click Me</buttion>
+
+        <script>
+            const btn=document.getElementById("btn");
+
+            btn.addEventListener("click",function(){
+                console.log(this); //Refers to button
+            });
+            btn.addEventListener("click",()=>{
+                console.log(this); //Window object
+            });
+        </script>
+    </body>
+</html>

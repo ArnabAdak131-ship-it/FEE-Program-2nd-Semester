@@ -1,0 +1,16 @@
+<html>
+    <body>
+        <button onclick="counter()">Click Counter</button>
+        <script>
+            function outer() {
+                let count = 0;
+
+                return function inner() {
+                    count++;
+                    alert("Count="+count);
+                };
+            }
+            const counter = outer();
+        </script>
+    </body>
+</html>

@@ -1,0 +1,13 @@
+<html>
+    <body>
+        <input type="text" id="name" placeholder="Enter Name">
+        <button onclick="display()">Submit</button>
+        <p id="output"></p>
+        <script>
+            const display = () => {
+                let name = document.getElementById("name").value;
+                document.getElementById("output").innerText=`Welcome, ${name}`;
+            };
+        </script>
+    </body>
+</html>

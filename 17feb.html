@@ -1,0 +1,17 @@
+<html>
+    <body>
+        <button id="btn">Click Me</button>
+        <script>
+            function clickCounter(){
+                let count=0;
+                document.getElementById("btn").addEventListener("click",
+                    function(){
+                        count++;
+                        console.log("Clicked:", count);
+                    }
+                );
+            }
+            clickCounter();
+        </script>
+    </body>
+</html>
